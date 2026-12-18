@@ -1,3 +1,14 @@
+## 9.0.1 - 2026-12-18
+* chore: update JSDoc to mark enrollment.accepted as no longer sent
+* Clarify in documentation that the `enrollment.accepted` webhook event
+* is no longer sent by the API. Update the example in `WebhookEvent`
+* to use `enrollment.elected` instead of `enrollment.accepted`.
+* Key changes:
+* Updated `EventName` JSDoc: `enrollment.accepted` now noted as "(no longer sent)"
+* Updated `ListWebhookEventsRequest` JSDoc: same clarification for `enrollment.accepted`
+* Updated `WebhookEvent.event_name` JSDoc example from `enrollment.accepted` to `enrollment.elected`
+* 🌿 Generated with Fern
+
 ## 9.0.0 - 2026-11-25
 ### Breaking Changes
 * **`MemberEnrollment.requires_qle_for_termination`** — new required `boolean` field added to `MemberEnrollment`; callers that construct or mock `MemberEnrollment` objects must add `requires_qle_for_termination: boolean` to avoid compile errors.

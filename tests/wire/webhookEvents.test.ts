@@ -18,7 +18,7 @@ describe("WebhookEventsClient", () => {
                 {
                     id: "wevt_abc123def456",
                     organization_id: "org_xyz789",
-                    event_name: "enrollment.accepted",
+                    event_name: "enrollment.elected",
                     resource_type: "enrollment",
                     resource_id: "enrl_sample123",
                     created_at: "2024-06-15T14:30:00Z",
@@ -243,7 +243,7 @@ describe("WebhookEventsClient", () => {
             data: {
                 id: "wevt_abc123def456",
                 organization_id: "org_xyz789",
-                event_name: "enrollment.accepted",
+                event_name: "enrollment.elected",
                 resource_type: "enrollment",
                 resource_id: "enrl_sample123",
                 created_at: "2024-06-15T14:30:00Z",

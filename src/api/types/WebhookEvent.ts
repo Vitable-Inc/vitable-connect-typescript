@@ -5,7 +5,7 @@ export interface WebhookEvent {
     id: string;
     /** The organization this event belongs to. */
     organization_id: string;
-    /** The event type, formatted as `{resource}.{action}` (e.g., `enrollment.accepted`). */
+    /** The event type, formatted as `{resource}.{action}` (e.g., `enrollment.elected`). */
     event_name: string;
     /** The type of resource affected (e.g., `enrollment`, `employee`). */
     resource_type: string;

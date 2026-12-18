@@ -13,7 +13,7 @@ export interface ListWebhookEventsRequest {
     created_after?: VitableConnect.CreatedAfter;
     created_before?: VitableConnect.CreatedBefore;
     /**
-     * * `enrollment.accepted` - Enrollment Accepted
+     * * `enrollment.accepted` - Enrollment Accepted (no longer sent)
      * * `enrollment.terminated` - Enrollment Terminated
      * * `enrollment.termination_rescheduled` - Enrollment Termination Rescheduled
      * * `enrollment.elected` - Enrollment Elected

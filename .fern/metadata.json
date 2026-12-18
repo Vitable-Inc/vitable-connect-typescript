@@ -8,10 +8,10 @@
         "includeApiReference": true,
         "offsetSemantics": "page-index"
     },
-    "originGitCommit": "98caa49db44459db1603355eb838244ac822c858",
+    "originGitCommit": "efc0e249755b1746d947256f3a993aa799c2fe9f",
     "originGitCommitIsDirty": false,
     "invokedBy": "ci",
     "requestedVersion": "AUTO",
     "ciProvider": "gitlab",
-    "sdkVersion": "9.0.0"
+    "sdkVersion": "9.0.1"
 }
